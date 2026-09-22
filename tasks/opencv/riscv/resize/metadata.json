@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/resize.cpp",
         "source_code_path": "opencv/hal/carotene/src/resize.cpp",
         "operator_description": "Resize images using different interpolation methods, supporting nearest neighbor (fast), area (high quality downsampling), and bilinear (smooth scaling) interpolation",
         "correctness_test_commands": [

@@ -5,6 +5,7 @@
         "module": "core",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/core/compare.cpp",
         "source_code_path": "opencv/hal/carotene/src/cmp.cpp",
         "operator_description": "Perform element-wise comparison operations (equal, not equal, greater than, greater than or equal) on two arrays, outputting binary mask representing comparison results",
         "correctness_test_commands": [

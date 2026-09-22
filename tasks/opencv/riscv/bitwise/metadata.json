@@ -5,6 +5,7 @@
         "module": "core",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/core/bitwise.cpp",
         "source_code_path": "opencv/hal/carotene/src/bitwise.cpp",
         "operator_description": "Perform element-wise bitwise operations (AND, OR, XOR, NOT), performing bitwise logical operations on two input arrays or array and scalar",
         "correctness_test_commands": [

@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/sobel.cpp",
         "source_code_path": "opencv/hal/carotene/src/sobel.cpp",
         "operator_description": "Calculate the first-order spatial derivative of an image in horizontal or vertical direction using a 3x3 Sobel kernel, used for edge detection and highlighting edge features",
         "correctness_test_commands": [

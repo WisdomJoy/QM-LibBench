@@ -5,6 +5,7 @@
         "module": "core",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/core/dotprod.cpp",
         "source_code_path": "opencv/hal/carotene/src/dot_product.cpp",
         "operator_description": "Calculate the dot product (scalar product) of two input arrays, multiplying corresponding elements and summing",
         "correctness_test_commands": [

@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/sep_filter.cpp",
         "source_code_path": "opencv/hal/carotene/src/separable_filter.cpp",
         "operator_description": "Apply a 3x3 separable filter to images, decomposing 2D convolution into 1D horizontal and vertical convolutions to improve computational efficiency",
         "correctness_test_commands": [

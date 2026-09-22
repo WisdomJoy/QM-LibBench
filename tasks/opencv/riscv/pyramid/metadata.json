@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/pyramids.cpp",
         "source_code_path": "opencv/hal/carotene/src/pyramid.cpp",
         "operator_description": "Perform image downsampling (PyrDown) or upsampling (PyrUp) operations using Gaussian pyramid filters, commonly used for multi-resolution image analysis",
         "correctness_test_commands": [

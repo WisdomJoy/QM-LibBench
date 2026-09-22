@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/gaussian_blur.cpp",
         "source_code_path": "opencv/hal/carotene/src/gaussian_blur.cpp",
         "operator_description": "Apply 3x3 Gaussian filter to images for smoothing, using Gaussian weighted kernel to reduce image noise and details",
         "correctness_test_commands": [

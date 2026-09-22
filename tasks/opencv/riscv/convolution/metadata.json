@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/filter.cpp",
         "source_code_path": "opencv/hal/carotene/src/convolution.cpp",
         "operator_description": "Apply 3x3 custom convolution kernel to images for general convolution operations, supporting constant and replicate border modes",
         "correctness_test_commands": [

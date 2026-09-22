@@ -5,6 +5,7 @@
         "module": "core",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/core/absdiff.cpp",
         "source_code_path": "opencv/hal/carotene/src/absdiff.cpp",
         "operator_description": "Calculate the absolute difference between corresponding elements of two input arrays",
         "correctness_test_commands": [

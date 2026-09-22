@@ -5,6 +5,7 @@
         "module": "core",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/core/min_max.cpp",
         "source_code_path": "opencv/hal/carotene/src/min_max.cpp",
         "operator_description": "Calculate element-wise minimum or maximum of two input arrays or array and scalar, supporting multiple data types",
         "correctness_test_commands": [

@@ -5,6 +5,7 @@
         "module": "imgproc",
         "source_arch": "arm",
         "target_arch": "riscv",
+        "target_file": "hal/riscv-rvv/src/imgproc/color.cpp",
         "source_code_path": "opencv/hal/carotene/src/colorconvert.cpp",
         "operator_description": "Perform conversions between different color spaces, supporting various color space conversion operations such as RGB to grayscale, RGB to YUV, YUV to RGB",
         "correctness_test_commands": [
